@@ -1,0 +1,7 @@
+*.db
+*.db-shm
+*.db-wal
+.env
+auth.json
+*.log
+__pycache__/
